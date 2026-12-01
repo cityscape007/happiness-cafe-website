@@ -1,0 +1,50 @@
+{
+ "post": {
+  "rest_base": "posts",
+  "name": "Posts"
+ },
+ "page": {
+  "rest_base": "pages",
+  "name": "Pages"
+ },
+ "attachment": {
+  "rest_base": "media",
+  "name": "Attachments"
+ },
+ "nav_menu_item": {
+  "rest_base": "menu-items",
+  "name": "Navigation Menu Items"
+ },
+ "wp_block": {
+  "rest_base": "blocks",
+  "name": "Patterns"
+ },
+ "wp_template": {
+  "rest_base": "templates",
+  "name": "Templates"
+ },
+ "wp_template_part": {
+  "rest_base": "template-parts",
+  "name": "Template Parts"
+ },
+ "wp_global_styles": {
+  "rest_base": "global-styles",
+  "name": "Global Styles"
+ },
+ "wp_navigation": {
+  "rest_base": "navigation",
+  "name": "Navigation Menus"
+ },
+ "wp_font_family": {
+  "rest_base": "font-families",
+  "name": "Font Families"
+ },
+ "wp_font_face": {
+  "rest_base": "font-families/(?P<font_family_id>[\\d]+)/font-faces",
+  "name": "Font Faces"
+ },
+ "product": {
+  "rest_base": "product",
+  "name": "Products"
+ }
+}
